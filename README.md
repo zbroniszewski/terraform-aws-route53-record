@@ -1,4 +1,4 @@
-# terraform-aws-route53-record [![Latest Release](https://img.shields.io/github/v/release/QIMA-Marketing/terraform-aws-route53-record.svg)](https://github.com/QIMA-Marketing/terraform-aws-route53-record/releases/latest)
+# terraform-aws-route53-record
 
 ## Requirements
 
